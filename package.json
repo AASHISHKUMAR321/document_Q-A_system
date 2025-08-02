@@ -1,0 +1,24 @@
+{
+  "name": "document_qa",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Document Q&A system with Google Drive integration and AI-powered answers",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test"
+  },
+  "keywords": [
+    "document",
+    "qa",
+    "ai",
+    "qdrant",
+    "google-drive"
+  ],
+  "author": "",
+  "license": "ISC"
+}
